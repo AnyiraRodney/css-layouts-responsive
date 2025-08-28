@@ -1,0 +1,120 @@
+/* ====== General Reset ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* ====== Header ====== */
+.header {
+  background: #0077cc;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* ====== Navigation using Flexbox ====== */
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  background: #005fa3;
+}
+
+.navbar ul li {
+  margin: 5px 15px;
+}
+
+.navbar ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  display: block;
+  border-radius: 5px;
+}
+
+.navbar ul li a:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+/* ====== Main Grid Layout ====== */
+.grid-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+.content {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 2px solid #ccc;
+}
+
+.sidebar {
+  background: #e0f7fa;
+  padding: 20px;
+  border-radius: 8px;
+  border: 2px solid #00acc1;
+}
+
+/* ====== Cards inside Flexbox ====== */
+.cards {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.card {
+  background: #fff3e0;
+  border: 2px solid #ffb74d;
+  padding: 20px;
+  border-radius: 8px;
+  flex: 1 1 30%; /* Flexible width for responsiveness */
+  margin: 10px;
+  text-align: center;
+}
+
+/* ====== Footer ====== */
+.footer {
+  background: #eee;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+  border-top: 3px solid #ccc;
+}
+
+/* ====== Media Queries ====== */
+@media (max-width: 768px) {
+  .grid-container {
+    grid-template-columns: 1fr;
+  }
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+  .card {
+    width: 80%;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar ul {
+    flex-direction: column;
+  }
+  .navbar ul li {
+    margin: 5px 0;
+  }
+}
